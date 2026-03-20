@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis AI | Fast, Reliable Help</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container" id="app">
+        <!-- Screen 1: Input -->
+        <section id="input-screen" class="screen active">
+            <header>
+                <div class="logo">🚨 Aegis AI</div>
+            </header>
+            <main>
+                <div class="hero">
+                    <h1>Aegis AI</h1>
+                    <p class="subtitle">Describe your situation. Get immediate help.</p>
+                </div>
+                <div class="input-wrapper">
+                    <textarea id="situation-input" placeholder="e.g., My father collapsed and is not responding"
+                        autofocus></textarea>
+                    <div class="input-actions">
+                        <button id="voice-btn" class="icon-btn" title="Voice Input (UI Only)">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                <line x1="12" x2="12" y1="19" y2="22" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <button id="help-btn" class="primary-btn">Get Immediate Help</button>
+                <button id="demo-btn" class="secondary-btn">Try Demo Scenario</button>
+            </main>
+        </section>
+
+        <!-- Screen 2: Processing -->
+        <section id="processing-screen" class="screen">
+            <div class="processing-content">
+                <div class="ai-orb">
+                    <div class="orb-inner"></div>
+                </div>
+                <div class="loading-steps">
+                    <p id="step-1" class="step">Analyzing situation...</p>
+                    <p id="step-2" class="step">Assessing risk level...</p>
+                    <p id="step-3" class="step">Generating response...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 3: Output -->
+        <section id="output-screen" class="screen">
+            <header class="compact">
+                <button id="back-btn" class="back-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m15 18-6-6 6-6" />
+                    </svg>
+                    New Assessment
+                </button>
+                <div class="logo-small">🚨 Aegis AI</div>
+            </header>
+            <div class="output-container">
+                <div class="output-section situation">
+                    <h2>🚨 Situation</h2>
+                    <p id="out-situation" class="content"></p>
+                </div>
+
+                <div class="output-section risk">
+                    <h2>⚠️ Risk Level</h2>
+                    <div id="out-risk" class="risk-badge"></div>
+                </div>
+
+                <div class="output-section signals">
+                    <h2>🧠 Key Signals</h2>
+                    <ul id="out-signals" class="bullet-list"></ul>
+                </div>
+
+                <div class="output-section actions highlighted">
+                    <h2>✅ Immediate Actions</h2>
+                    <ol id="out-actions" class="number-list"></ol>
+                </div>
+
+                <div class="output-section steps">
+                    <h2>📍 Next Steps</h2>
+                    <p id="out-steps" class="content"></p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

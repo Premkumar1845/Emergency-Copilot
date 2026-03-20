@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #030712;
+  --bg-mid: #0b1120;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+}
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at 15% 15%, #14304f 0%, transparent 35%),
+    radial-gradient(circle at 85% 20%, #5b1d1d 0%, transparent 32%),
+    linear-gradient(150deg, var(--bg-mid) 0%, var(--bg-deep) 65%);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
